@@ -4,6 +4,6 @@
 - Every employee works only with one project during the mentioned period
 - Employees can work on the same project, independently
 - The opportunity to get employees by project
-- The opportunity to get available employees (who doesn't work on any project) for a specific time. 
+- The opportunity to get available employees (who doesn't work on any project) for a specific time 
 - The possibility to add new projects
 - The possibility to check if there any employees , who has not completed the project before the deadline
