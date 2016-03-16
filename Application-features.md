@@ -1,0 +1,6 @@
+- Show current state of employees (availability: who is/isn't working on project) on a specific date
+- Assigning project to employee
+- Finishing work on project
+- Show employee by name of the project
+- Report about employees, who has not completed the project before the deadline
+- Show all employees of the company, their positions.
