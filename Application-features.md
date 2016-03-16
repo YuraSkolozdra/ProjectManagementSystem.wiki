@@ -4,3 +4,4 @@
 - Show employee by name of the project
 - Report about employees, who has not completed the project before the deadline
 - Show all employees of the company, their positions.
+- Change position of the employee
